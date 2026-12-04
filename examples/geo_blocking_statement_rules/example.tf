@@ -1,5 +1,5 @@
 provider "aws" {
-  region = "us-east-1"
+  region = "ca-central-1"
 }
 
 module "waf" {
@@ -11,7 +11,7 @@ module "waf" {
   waf_scop             = "REGIONAL"
 
   web_acl_association = true
-  resource_arn_list   = ["arn:aws:elasticloadbalancing:us-east-1:924144197303:loadbalancer/app/test-waf-alb/3283563be7d87786"]
+  resource_arn_list   = ["arn:aws:elasticloadbalancing:ca-central-1:924144197303:loadbalancer/app/test-waf-alb/3283563be7d87786"]
 
   visibility_config = {
     cloudwatch_metrics_enabled = true
